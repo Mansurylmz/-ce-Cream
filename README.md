@@ -4,7 +4,7 @@ Bu tek sayfalık projede, mevcut birim test becerilerimi ve anlayışımı önem
 # Ekran Kaydı
 Projenin nasıl göründüğüne dair bir fikir edinmek için aşağıdaki gif'e göz atabilirsiniz
 
+![ice-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/2a0f8268-3091-4f30-8ae5-2d04e578ea28)
 
 
-https://github.com/user-attachments/assets/b0a7ffef-82cf-4e60-a8fe-7ae3e04cb004
 
